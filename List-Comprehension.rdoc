@@ -4,6 +4,8 @@ List comprehension offers a shorter syntax when you want to create a new list ba
 List comprehension is considerably faster than processing a list using the for loop.
 
 For example :
+Example 1
+
 Suppose we need to print table of 2. then we can write a syntax in traditional way as,
    Table = []
    for i in range(1,11):
@@ -19,3 +21,21 @@ Same thing we can do using list comprehension.
    print(Table)
    
    Output: [2, 4, 6, 8, 10, 12, 14, 16, 18, 20]
+
+Example 2
+
+If we want print 2D array using list. So basically we are using nested loop in that ,
+   matrix = []
+   for i in range(3):
+      matrix.append([])
+      for j in range(3):
+          matrix[i].append(j)
+   print(matrix)
+   Output: [[0, 1, 2], [0, 1, 2], [0, 1, 2]]  
+Using list comprehension 
+   matrix = [[j for j in range(3)] for i in range(3)]
+   print(matrix)
+   Output: [[0, 1, 2], [0, 1, 2], [0, 1, 2]]
+
+
+Example 3
