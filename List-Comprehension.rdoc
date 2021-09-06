@@ -47,6 +47,7 @@ Using list comprehension
 
 
 Example 3
+
 Question: If you want to print pattern like [1,1,1,2,4,8,3,9,27,4,16,64]
 using list comprehension you cam simply write it as ,
 
